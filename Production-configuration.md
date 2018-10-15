@@ -9,8 +9,6 @@ version: '3.4'
 services:
     app:
         env_file: .env
-        environment:
-            DOCKER_BUILD_ENVIRONMENT: prod
 
     reverse-proxy:
         restart: always
